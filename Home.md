@@ -1,0 +1,1 @@
+Welcome to the MiniMOJO wiki! This document is designed to provide a guide for assembling and maintaining a MiniMOJO. 
