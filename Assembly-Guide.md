@@ -1,4 +1,4 @@
-Assembling a MiniMOJO is currently the most time-consuming part of the entire enterprise. The steps involved in assembling a minimojo include
+Assembling a MiniMOJO is currently the most time-consuming part of the entire enterprise. The steps involved in assembling a MiniMOJO include
 
  1. Calibrating the Motors
  2. Rewiring the Motors
@@ -11,3 +11,5 @@ Assembling a MiniMOJO is currently the most time-consuming part of the entire en
  9. Wiring the motors to the boards
  10. Verifying the construction
  11. Adding the outer arms
+
+Each of these steps will have a dedicated section that describes the process in detail. 
