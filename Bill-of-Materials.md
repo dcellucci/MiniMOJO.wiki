@@ -9,7 +9,7 @@ MiniMOJO is composed of a number of parts both standard a custom, from a variety
 | Quantity  | Name          |
 |   :---:   |:-------------:| 
 | 4         | Dowel Pins, Type 316 Stainless Steel, 1/16" Diameter, 1/8" Length. PN: [97395A394](https://www.mcmaster.com/#97395a394/)|
-| 
+| 4         | 
 
 
  
